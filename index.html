@@ -46,13 +46,13 @@ button,input,select{font:inherit}button{cursor:pointer}.shell{max-width:1020px;m
 
 
 <nav class="nav">
-<button class="tab" data-view="cambio">Cambio</button>
-<button class="tab active" data-view="agenda">Fecha</button><button class="tab" data-view="sectores">Sector</button><button class="tab" data-view="lugares">Lugares</button><button class="tab" data-view="mapa">Mapa</button><button class="tab" data-view="checklist">Checklist</button>
+<button class="tab active" data-view="cambio">Cambio</button>
+<button class="tab" data-view="agenda">Fecha</button><button class="tab" data-view="sectores">Sector</button><button class="tab" data-view="lugares">Lugares</button><button class="tab" data-view="mapa">Mapa</button><button class="tab" data-view="checklist">Checklist</button>
 </nav>
 <main>
 <div class="edit-toolbar"><button id="addPoint" type="button">＋ Agregar punto</button><button id="syncPoints" type="button">Sincronizar con GitHub</button></div>
 <p class="edit-status" id="editStatus" role="status">Los cambios se guardan en este dispositivo. Sincroniza para verlos en otros dispositivos.</p>
-<section id="cambioView" class="hidden"><section class="currency-card" aria-label="Calculadora de monedas">
+<section id="cambioView"><section class="currency-card" aria-label="Calculadora de monedas">
 <div class="currency-top"><span>Calculadora de viaje</span><button type="button" id="currencySwap" aria-label="Cambiar moneda de entrada">⇅</button></div>
 <div class="money-row money-active"><label for="money-ARS">ARS <span>Pesos argentinos</span></label><input id="money-ARS" type="text" inputmode="decimal" value="0" autocomplete="off" aria-label="Monto en pesos argentinos"></div>
 <div class="money-row"><label for="money-COP">COP <span>Pesos colombianos</span></label><input id="money-COP" type="text" inputmode="decimal" value="0" autocomplete="off" aria-label="Monto en pesos colombianos"></div>
@@ -69,7 +69,7 @@ button,input,select{font:inherit}button{cursor:pointer}.shell{max-width:1020px;m
 <p class="edit-status" id="checklistStatus" role="status">Marca lo que ya tengas listo. Puedes editar, agregar y quitar elementos. Se guarda en este dispositivo; usa Sincronizar con GitHub para verlo en los demás.</p>
 <div id="checklistGroups"></div>
 </section>
-<section id="agendaView">
+<section id="agendaView" class="hidden">
 <div class="section-head"><div><div class="eyebrow">Tu viaje</div><h2>Agenda por fecha</h2></div><div class="count">28 nov. — 8 dic.</div></div>
 <div class="day-list" id="agendaList"></div>
 </section>
