@@ -44,7 +44,15 @@ button,input,select{font:inherit}button{cursor:pointer}.shell{max-width:1020px;m
 <div class="meta"><span>⌖ Costa Rica 4150 · Palermo</span><span>11 jornadas</span><span>Consulta desde el celular</span></div>
 </section>
 
-<section class="currency-card" aria-label="Calculadora de monedas">
+
+<nav class="nav">
+<button class="tab" data-view="cambio">Cambio</button>
+<button class="tab active" data-view="agenda">Fecha</button><button class="tab" data-view="sectores">Sector</button><button class="tab" data-view="lugares">Lugares</button><button class="tab" data-view="mapa">Mapa</button><button class="tab" data-view="checklist">Checklist</button>
+</nav>
+<main>
+<div class="edit-toolbar"><button id="addPoint" type="button">＋ Agregar punto</button><button id="syncPoints" type="button">Sincronizar con GitHub</button></div>
+<p class="edit-status" id="editStatus" role="status">Los cambios se guardan en este dispositivo. Sincroniza para verlos en otros dispositivos.</p>
+<section id="cambioView" class="hidden"><section class="currency-card" aria-label="Calculadora de monedas">
 <div class="currency-top"><span>Calculadora de viaje</span><button type="button" id="currencySwap" aria-label="Cambiar moneda de entrada">⇅</button></div>
 <div class="money-row money-active"><label for="money-ARS">ARS <span>Pesos argentinos</span></label><input id="money-ARS" type="text" inputmode="decimal" value="0" autocomplete="off" aria-label="Monto en pesos argentinos"></div>
 <div class="money-row"><label for="money-COP">COP <span>Pesos colombianos</span></label><input id="money-COP" type="text" inputmode="decimal" value="0" autocomplete="off" aria-label="Monto en pesos colombianos"></div>
@@ -53,13 +61,7 @@ button,input,select{font:inherit}button{cursor:pointer}.shell{max-width:1020px;m
 <p class="currency-rate" id="currencyRateLabel"></p><p class="currency-note">ARS/COP: tasa aplicada en tu compra; puede variar en otros pagos.</p><p class="currency-note" id="usdRateSource">USD de referencia · 28/11/2026 · ExchangeRate-API. No es una tasa verificada de tu tarjeta.</p>
 <p id="currencyError" role="status"></p>
 <details id="currencyRateDetails"><summary>Ajustar tasas</summary><form id="currencyRates"><label>COP por 1 ARS<input id="arsCardRate" inputmode="decimal" required autocomplete="off"></label><button type="button" id="restoreCardRate">Usar tasa de mi compra</button><label>COP por 1 USD<input id="usdCopRate" inputmode="decimal" required autocomplete="off"></label><button type="button" id="refreshUsdRate">Actualizar USD de referencia</button><button type="submit">Guardar tasas</button><p class="currency-note">Las tasas que ajustes se guardan en este dispositivo. <a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">Fuente USD: ExchangeRate-API</a>.</p></form></details>
-</section>
-<nav class="nav">
-<button class="tab active" data-view="agenda">Fecha</button><button class="tab" data-view="sectores">Sector</button><button class="tab" data-view="lugares">Lugares</button><button class="tab" data-view="mapa">Mapa</button><button class="tab" data-view="checklist">Checklist</button>
-</nav>
-<main>
-<div class="edit-toolbar"><button id="addPoint" type="button">＋ Agregar punto</button><button id="syncPoints" type="button">Sincronizar con GitHub</button></div>
-<p class="edit-status" id="editStatus" role="status">Los cambios se guardan en este dispositivo. Sincroniza para verlos en otros dispositivos.</p>
+</section></section>
 <section id="checklistView" class="hidden">
 <div class="section-head"><div><div class="eyebrow">Preparar el viaje</div><h2>Checklist de viaje · Argentina</h2></div></div>
 <div class="packing-progress"><div><span>Progreso de equipaje</span><strong id="packingCount" aria-live="polite">0/79</strong></div><progress id="packingProgress" value="0" max="79" aria-label="Progreso de equipaje"></progress></div>
@@ -277,7 +279,7 @@ function renderMap(){
    : "Abrir Google Maps ↗";
 }
 
-document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("active",x===b));["agenda","sectores","lugares","mapa","checklist"].forEach(v=>$(v+"View").classList.toggle("hidden",v!==b.dataset.view));if(b.dataset.view==="mapa"){setTimeout(()=>{initMap();if(map)map.invalidateSize()},120)}}));
+document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("active",x===b));["cambio","agenda","sectores","lugares","mapa","checklist"].forEach(v=>$(v+"View").classList.toggle("hidden",v!==b.dataset.view));if(b.dataset.view==="mapa"){setTimeout(()=>{initMap();if(map)map.invalidateSize()},120)}}));
 setupCheckboxDropdown("sectorPick",sectors,"Todos los sectores");setupCheckboxDropdown("filterSector",sectors,"Todos los sectores");setupCheckboxDropdown("mapSector",sectors,"Todos los sectores");
 fillSelect("catPick",cats,"Todas las categorías");fillSelect("filterCat",cats,"Todas las categorías");fillSelect("mapCat",cats,"Todas las categorías");
 fillSelect("filterOrigin",[...new Set(P.map(p=>p[3]))],"Todos los orígenes");
