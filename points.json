@@ -231,18 +231,18 @@
     },
     "new-cf7216ae-309b-4485-9ea1-fc9e6cf2d6be": {
       "value": [
-        "Monserrat",
+        "San Telmo",
         "Avenida de Mayo al 800",
         "Paseo",
         "Plan de San Telmo",
-        "Parada complementaria al recorrido de San Telmo. Ubicación aproximada de la cuadra; dirección geocodificada por USIG.",
+        "Parada complementaria del plan de San Telmo. Dirección ubicada en Monserrat; incluida en este sector para encontrarla junto al recorrido. Ubicación aproximada de la cuadra, geocodificada por USIG.",
         "Av. de Mayo 800",
         -34.608867,
         -58.377609,
         "Dom. 29 nov.",
         "new-cf7216ae-309b-4485-9ea1-fc9e6cf2d6be"
       ],
-      "updated": 1795967691318
+      "updated": 1795969379383
     }
   },
   "days": {
