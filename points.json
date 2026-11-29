@@ -228,6 +228,21 @@
     "base-15": {
       "deleted": true,
       "updated": 1795808521519
+    },
+    "new-cf7216ae-309b-4485-9ea1-fc9e6cf2d6be": {
+      "value": [
+        "Monserrat",
+        "Avenida de Mayo al 800",
+        "Paseo",
+        "Plan de San Telmo",
+        "Parada complementaria al recorrido de San Telmo. Ubicación aproximada de la cuadra; dirección geocodificada por USIG.",
+        "Av. de Mayo 800",
+        -34.608867,
+        -58.377609,
+        "Dom. 29 nov.",
+        "new-cf7216ae-309b-4485-9ea1-fc9e6cf2d6be"
+      ],
+      "updated": 1795967691318
     }
   },
   "days": {
@@ -257,6 +272,15 @@
         "Falena, Gould, Mandrágora, Mercado de Pulgas, La Mezzetta y Café San Bernardo. Museo de Ciencias Naturales queda en Caballito, aparte."
       ],
       "updated": 1795799356560
+    },
+    "1": {
+      "value": [
+        "Dom. 29 nov.",
+        "San Telmo",
+        "Feria dominical, Plaza Dorrego, Pasaje Defensa, Mafalda y Mercado de San Telmo. Parada complementaria: Avenida de Mayo al 800, en Monserrat, vinculada al paseo por San Telmo.",
+        "Antigüedades, librerías, cafés históricos y Museo de Arte Moderno como adicional."
+      ],
+      "updated": 1795967691318
     }
   },
   "checklist": {
