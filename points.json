@@ -524,10 +524,10 @@
         "O Higgins 2390",
         -34.557205,
         -58.455288,
-        "Por asignar",
+        "",
         "new-88509bdb-675e-4418-9ad9-fb446935c095"
       ],
-      "updated": 1796184303082
+      "updated": 1796241404536
     },
     "new-654208f4-e137-4534-988d-02e49e6e7575": {
       "value": [
@@ -644,10 +644,10 @@
         "Juramento 1800",
         -34.558778,
         -58.451137,
-        "Por asignar",
+        "",
         "new-0eea83d7-a0e5-4cf3-b4f6-05def6b3bff7"
       ],
-      "updated": 1796184303082
+      "updated": 1796241404536
     },
     "new-37de7c2b-f518-49c7-bd0e-89b22b7efb3f": {
       "value": [
@@ -659,10 +659,10 @@
         "Juramento 2291",
         -34.561129,
         -58.455265,
-        "Por asignar",
+        "",
         "new-37de7c2b-f518-49c7-bd0e-89b22b7efb3f"
       ],
-      "updated": 1796184303082
+      "updated": 1796241404536
     },
     "new-5afc4653-bfdb-4cc0-a1cf-22694f146c8e": {
       "value": [
@@ -843,6 +843,141 @@
         "base-47"
       ],
       "updated": 1796184303082
+    },
+    "new-30f7d2bb-9341-4bc7-b332-ce0dbaffa643": {
+      "value": [
+        "Belgrano",
+        "EmprendeDoor · Galería Belgrano",
+        "Diseño independiente",
+        "Arte, diseño y paseos personales",
+        "Local 48, Galería Belgrano. Marcas independientes argentinas: bolsos, accesorios, joyería, cerámica, cuadernos, stickers, decoración e indumentaria. Prioridad para tu búsqueda de comercio de autor. Confirmar horario. Fuente: https://emprendedoor.ar/preguntas-frecuentes/",
+        "Av. Cabildo 1849",
+        -34.564367,
+        -58.454528,
+        "",
+        "new-30f7d2bb-9341-4bc7-b332-ce0dbaffa643"
+      ],
+      "updated": 1796241404535
+    },
+    "new-e8973334-b64d-465f-8f2d-9299e1c51701": {
+      "value": [
+        "Belgrano",
+        "Tintha · Papelería y objetos",
+        "Diseño independiente",
+        "Arte, diseño y paseos personales",
+        "Papelería de diseño, agendas, tazas, velas y objetos textiles. Lunes a viernes 10 a 20, sábados 10 a 19 según tienda; confirmar. Fuente: https://www.tintha.com.ar/",
+        "Cuba 1929",
+        -34.562548,
+        -58.453291,
+        "",
+        "new-e8973334-b64d-465f-8f2d-9299e1c51701"
+      ],
+      "updated": 1796241404535
+    },
+    "new-4778f0ba-77ff-48ad-9e07-b3b4303f3add": {
+      "value": [
+        "Belgrano",
+        "Exótica Oriental Design",
+        "Diseño independiente",
+        "Arte, diseño y paseos personales",
+        "Marca argentina de ropa y joyería de diseño propio. Vestidos, blusas, pantalones, camperas y accesorios. Lunes a sábados 10 a 20 según web; confirmar. Está más al norte del circuito Barrio Chino. Fuente: https://www.exoticaoriental.com.ar/sobre-nosotros",
+        "Av. Cabildo 2805",
+        -34.556192,
+        -58.461649,
+        "",
+        "new-4778f0ba-77ff-48ad-9e07-b3b4303f3add"
+      ],
+      "updated": 1796241404535
+    },
+    "new-532894da-ee0c-47d5-8980-6af8fc0dc779": {
+      "value": [
+        "Belgrano",
+        "La Aldea · Objetos y bazar",
+        "Tienda de diseño / bazar",
+        "Arte, diseño y paseos personales",
+        "Locales contiguos Cabildo 1561 y 1565. Objetos, regalos y bazar de diseño nacional e internacional. Opción complementaria: mezcla diseño con productos comerciales, no es exclusivamente de autores independientes. Fuente: https://laaldea.ar/",
+        "Av. Cabildo 1561",
+        -34.566354,
+        -58.451588,
+        "",
+        "new-532894da-ee0c-47d5-8980-6af8fc0dc779"
+      ],
+      "updated": 1796241404535
+    },
+    "new-88106a04-a3a2-47d3-bbf7-9e606a80630c": {
+      "value": [
+        "Belgrano",
+        "Cuervo Café · Belgrano",
+        "Café",
+        "Arte, diseño y paseos personales",
+        "Café de especialidad y helados. Pausa en Bajo Belgrano, hacia el este del Barrio Chino. Martes a domingos 8 a 20 según web; consultar carta y precios. Fuente: https://cuervocafe.com/locales/",
+        "Juramento 1284",
+        -34.555269,
+        -58.445235,
+        "",
+        "new-88106a04-a3a2-47d3-bbf7-9e606a80630c"
+      ],
+      "updated": 1796241404535
+    },
+    "new-07959c96-2532-48f1-9dad-4ee2a551df44": {
+      "value": [
+        "Belgrano",
+        "Manly · Café y pastelería",
+        "Café",
+        "Arte, diseño y paseos personales",
+        "Dentro de Vía Viva junto al Barrio Chino. Café de especialidad, pastelería y propuesta de inspiración australiana con guiños asiáticos. Referencias publican locales 208-209 y otras 108: confirmar ubicación interior y horario en @manly.ln. Consultar precios. Fuente: https://www.eltrecetv.com.ar/cucinare/2026/02/19/20-propuestas-para-comer-en-el-barrio-chino-del-dim-sum-a-la-parrilla-pasando-por-focaccias-ahumados-y-mas/",
+        "Olazabal 1771",
+        -34.556632,
+        -58.452436,
+        "",
+        "new-07959c96-2532-48f1-9dad-4ee2a551df44"
+      ],
+      "updated": 1796241404535
+    },
+    "new-83b94e2f-8a93-4db3-9580-cf577d3736ad": {
+      "value": [
+        "Belgrano",
+        "Feng Wei",
+        "Restaurante",
+        "Arte, diseño y paseos personales",
+        "Barrio Chino, local 10. Cocina china, sopas y dumplings. Referencia de reseña consultada: ramen ARS 20.000 y entradas ARS 8.000–10.000. Google 4,5/5 con 172 opiniones reproducidas por Restaurant Guru. Datos de planificación, no carta vigente confirmada. Consultar precio con bebida antes de pedir. Fuente: https://es.restaurantguru.com/Feng-Wei-Buenos-Aires",
+        "Juramento 1698",
+        -34.558054,
+        -58.449915,
+        "",
+        "new-83b94e2f-8a93-4db3-9580-cf577d3736ad"
+      ],
+      "updated": 1796241404535
+    },
+    "new-2389cca7-a7a5-475d-a90d-45ea3e51ce4b": {
+      "value": [
+        "Belgrano",
+        "Orei Ramen · Barrio Chino",
+        "Restaurante",
+        "Arte, diseño y paseos personales",
+        "Local 8. Ramen. Google 4,3/5 con 2.091 opiniones reproducidas por Restaurant Guru; gasto reportado ARS 20.000–30.000 por persona. Referencia consultada, no tarifa confirmada. Consultar carta vigente. Fuente: https://es.restaurantguru.com/Orei-Modern-Japanese-Buenos-Aires",
+        "Echeverria 1677",
+        -34.55877,
+        -58.448847,
+        "",
+        "new-2389cca7-a7a5-475d-a90d-45ea3e51ce4b"
+      ],
+      "updated": 1796241404535
+    },
+    "new-a1a82b15-d18f-489e-a3a3-d8c6d4573289": {
+      "value": [
+        "Belgrano",
+        "Lai Lai · Cocina china",
+        "Restaurante",
+        "Arte, diseño y paseos personales",
+        "Cocina china en Barrio Chino. Google 4,3/5 con 1.854 opiniones reproducidas por Restaurant Guru; rango reportado ARS 20.000–30.000 por persona. Algunas guías indican Arribeños 2168: confirmar entrada. Consultar carta y medios de pago. Fuente: https://es.restaurantguru.com/Lai-Lai-Buenos-Aires",
+        "Arribenos 2160",
+        -34.557534,
+        -58.450588,
+        "",
+        "new-a1a82b15-d18f-489e-a3a3-d8c6d4573289"
+      ],
+      "updated": 1796241404535
     }
   },
   "days": {
