@@ -141,14 +141,14 @@
         "Caminito / Bombonera",
         "Patrimonio / fútbol",
         "Clau",
-        "Barrio y estadio",
+        "Caminito y vista exterior de la Bombonera. Sin visita al interior, museo ni tour pago.",
         "",
         -34.638,
         -58.364,
         "Vie. 4 dic.",
         "base-49"
       ],
-      "updated": 1795799356560
+      "updated": 1796170796485
     },
     "base-50": {
       "value": [
@@ -268,10 +268,10 @@
       "value": [
         "Vie. 4 dic.",
         "La Boca",
-        "Caminito, Bombonera, Fundación Proa, Museo Quinquela Martín y recorrido diurno.",
+        "Caminito, Bombonera (solo exterior, sin entrada al estadio ni al museo), Fundación Proa, Museo Quinquela Martín y recorrido diurno.",
         "El Obrero, cantinas, arte urbano y fotografía."
       ],
-      "updated": 1795799356560
+      "updated": 1796170796485
     },
     "8": {
       "value": [
