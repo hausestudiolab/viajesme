@@ -243,6 +243,96 @@
         "new-cf7216ae-309b-4485-9ea1-fc9e6cf2d6be"
       ],
       "updated": 1795969379383
+    },
+    "new-a496bc0b-3282-4139-96d3-f521e2502286": {
+      "value": [
+        "Palermo",
+        "Gorrión · Mochilas y accesorios",
+        "Diseño independiente",
+        "Tiendas de diseño de autor",
+        "Mochilas, bolsos, riñoneras, billeteras y accesorios hechos a mano por productores locales. Referencia indicada por ti. Fuente: https://www.soygorrion.com.ar/ Ubicación por dirección: USIG CABA.",
+        "Gurruchaga 1783",
+        -34.588249,
+        -58.427438,
+        "Por asignar",
+        "new-a496bc0b-3282-4139-96d3-f521e2502286"
+      ],
+      "updated": 1796183143806
+    },
+    "new-1ab30a1b-3ee5-4377-b55e-9c43f83e45d7": {
+      "value": [
+        "Palermo",
+        "Montón · Junta de diseño",
+        "Diseño independiente",
+        "Tiendas de diseño de autor",
+        "Pines, totes, bolsos, postales, libretas, cerámica y pequeños objetos de marcas independientes. Atención al público: miércoles a sábados de 14 a 19; confirmar antes de ir. Fuente: https://www.monton.com.ar/ Ubicación por dirección: USIG CABA.",
+        "Julián Álvarez 1293",
+        -34.594403,
+        -58.42641,
+        "Por asignar",
+        "new-1ab30a1b-3ee5-4377-b55e-9c43f83e45d7"
+      ],
+      "updated": 1796183143806
+    },
+    "new-243c16ad-3235-4c4e-a221-8874a9cf6e86": {
+      "value": [
+        "Recoleta",
+        "Morris Arte Gráfico",
+        "Diseño independiente",
+        "Tiendas de diseño de autor",
+        "Galería Patio del Liceo, local 21. Prints, serigrafía, risografía, postales y objetos de artistas locales. Priorizar ediciones gráficas y piezas pequeñas; confirmar horario. Fuente: https://www.morrisartegrafico.com.ar/contacto/ Ubicación por dirección: USIG CABA.",
+        "Av. Santa Fe 2729",
+        -34.593044,
+        -58.405367,
+        "Por asignar",
+        "new-243c16ad-3235-4c4e-a221-8874a9cf6e86"
+      ],
+      "updated": 1796183143806
+    },
+    "new-e949655e-107a-46c3-ac31-078239260e03": {
+      "value": [
+        "Palermo",
+        "Monoblock · Palermo Soho",
+        "Diseño independiente",
+        "Tiendas de diseño de autor",
+        "Papelería ilustrada, libros y objetos de uso cotidiano con diseño e ilustración. Tienda Palermo Soho; horario publicado: lunes a domingo 11 a 20, sujeto a cambios. Fuente: https://www.monoblock.tv/nuestras-tiendas/ Ubicación por dirección: USIG CABA.",
+        "El Salvador 4833",
+        -34.588427,
+        -58.428488,
+        "Por asignar",
+        "new-e949655e-107a-46c3-ac31-078239260e03"
+      ],
+      "updated": 1796183143806
+    },
+    "new-0b868a4f-7c18-4e60-b059-6174e5642aff": {
+      "value": [
+        "Palermo",
+        "Patrón · Diseño argentino",
+        "Diseño independiente",
+        "Tiendas de diseño de autor",
+        "Selección de diseñadores independientes argentinos: carteras, joyería contemporánea, textiles y accesorios de autor. Más enfocada en accesorios que en prints o pines. Fuente: https://patronba.com/acerca-de-patron/ Ubicación por dirección: USIG CABA.",
+        "Malabia 1644",
+        -34.590488,
+        -58.426619,
+        "Por asignar",
+        "new-0b868a4f-7c18-4e60-b059-6174e5642aff"
+      ],
+      "updated": 1796183143806
+    },
+    "new-24b9015f-ee58-406d-84c5-506a315a037e": {
+      "value": [
+        "San Telmo",
+        "Quorum · Tienda de arte",
+        "Diseño independiente",
+        "Tiendas de diseño de autor",
+        "Ediciones gráficas, ilustración, libros independientes y objetos de artistas. Selección enfocada en piezas pequeñas y prints; también venden obra enmarcada. Fuente: https://tiendaquorum.com/ Ubicación por dirección: USIG CABA.",
+        "Defensa 894",
+        -34.61836,
+        -58.371579,
+        "Por asignar",
+        "new-24b9015f-ee58-406d-84c5-506a315a037e"
+      ],
+      "updated": 1796183143806
     }
   },
   "days": {
