@@ -141,14 +141,14 @@
         "Caminito / Bombonera",
         "Patrimonio / fútbol",
         "Clau",
-        "Caminito y vista exterior de la Bombonera. Sin visita al interior, museo ni tour pago.",
+        "Salida breve y diurna por Caminito; Bombonera solo exterior, sin entrada al estadio, museo ni tour pago.",
         "",
         -34.638,
         -58.364,
         "Vie. 4 dic.",
         "base-49"
       ],
-      "updated": 1796170796485
+      "updated": 1796184303082
     },
     "base-50": {
       "value": [
@@ -156,14 +156,14 @@
         "Fundación Proa / Quinquela Martín",
         "Museos",
         "Plan de sector",
-        "Arte contemporáneo e historia",
+        "Prioridad personal: arte contemporáneo y arquitectura de Fundación Proa junto al Riachuelo. Elegir entrada según exposición y presupuesto. Quinquela Martín es otra institución; consultar cada sede por separado.",
         "Av. Pedro de Mendoza 1929",
         -34.638,
         -58.361,
         "Vie. 4 dic.",
         "base-50"
       ],
-      "updated": 1795799356560
+      "updated": 1796184303082
     },
     "new-18c880f6-5e66-4acb-adfd-14446952ee70": {
       "value": [
@@ -498,6 +498,351 @@
         "new-c6c6857d-01fd-4998-a633-5ee8bc2948b8"
       ],
       "updated": 1796183831368
+    },
+    "new-19766ce4-3a81-48fc-a88b-6cbbd606408f": {
+      "value": [
+        "Recoleta",
+        "Museo Xul Solar",
+        "Museo",
+        "Arte, diseño y paseos personales",
+        "Prioridad personal: acuarelas, símbolos, lenguajes inventados y arquitectura imaginada. Un universo artístico singular. Consultar entrada y horarios. Fuente: https://turismo.buenosaires.gob.ar/es/otros-establecimientos/museo-xul-solar",
+        "Laprida 1212",
+        -34.594707,
+        -58.407807,
+        "Por asignar",
+        "new-19766ce4-3a81-48fc-a88b-6cbbd606408f"
+      ],
+      "updated": 1796184303082
+    },
+    "new-88509bdb-675e-4418-9ad9-fb446935c095": {
+      "value": [
+        "Belgrano",
+        "Museo Casa de Yrurtia",
+        "Museo",
+        "Arte, diseño y paseos personales",
+        "Casa con jardín y esculturas para una visita íntima. Combinar con Belgrano y Barrio Chino. Consultar aperturas antes de ir. Fuente: https://museoyrurtia.cultura.gob.ar/",
+        "O Higgins 2390",
+        -34.557205,
+        -58.455288,
+        "Por asignar",
+        "new-88509bdb-675e-4418-9ad9-fb446935c095"
+      ],
+      "updated": 1796184303082
+    },
+    "new-654208f4-e137-4534-988d-02e49e6e7575": {
+      "value": [
+        "Palermo Chico",
+        "Museo Nacional de Arte Decorativo",
+        "Museo",
+        "Arte, diseño y paseos personales",
+        "Prioridad personal: arquitectura, interiores, mobiliario, materiales y oficios. El edificio forma parte de la experiencia. Consultar horarios y entrada. Fuente: https://museoartedecorativo.cultura.gob.ar/",
+        "Av. del Libertador 1902",
+        -34.582442,
+        -58.400859,
+        "Por asignar",
+        "new-654208f4-e137-4534-988d-02e49e6e7575"
+      ],
+      "updated": 1796184303082
+    },
+    "new-95b9b20e-dfc1-4ad0-9ab6-acb4780ef9ea": {
+      "value": [
+        "Monserrat",
+        "Palacio Barolo",
+        "Arquitectura",
+        "Arte, diseño y paseos personales",
+        "Arquitectura simbólica inspirada en la Divina Comedia. El recorrido interior es pago; consultar reserva y tarifa. Opción especial si encaja en el presupuesto. Fuente: https://palaciobarolo.com.ar/",
+        "Av. de Mayo 1370",
+        -34.609433,
+        -58.385828,
+        "Por asignar",
+        "new-95b9b20e-dfc1-4ad0-9ab6-acb4780ef9ea"
+      ],
+      "updated": 1796184303082
+    },
+    "new-8aae9971-8e91-4a2f-a530-e1b0d0a9c9dc": {
+      "value": [
+        "La Boca",
+        "Usina del Arte",
+        "Centro cultural",
+        "Arte, diseño y paseos personales",
+        "Antigua usina eléctrica convertida en espacio cultural. Combinar con La Boca y revisar programación y condiciones de acceso para elegir una actividad concreta. Fuente: https://usinadelarte.ar/",
+        "Agustin R. Caffarena 1",
+        -34.628692,
+        -58.356101,
+        "Por asignar",
+        "new-8aae9971-8e91-4a2f-a530-e1b0d0a9c9dc"
+      ],
+      "updated": 1796184303082
+    },
+    "new-ffc350de-1992-42ac-b8d7-a284abaada09": {
+      "value": [
+        "Recoleta",
+        "Palacio Duhau · Jardín y galería",
+        "Arquitectura",
+        "Arte, diseño y paseos personales",
+        "Arquitectura, jardín y galería de exposiciones dentro de un hotel. Consultar acceso a la muestra y al jardín; no asumir libre acceso a todas las áreas. Fuente: https://www.argentina.gob.ar/palacio-duhau",
+        "Posadas 1350",
+        -34.588486,
+        -58.385579,
+        "Por asignar",
+        "new-ffc350de-1992-42ac-b8d7-a284abaada09"
+      ],
+      "updated": 1796184303082
+    },
+    "new-73c88e87-26f8-43f7-8d46-28eebc694c92": {
+      "value": [
+        "Puerto Madero",
+        "Puente de la Mujer",
+        "Arquitectura",
+        "Arte, diseño y paseos personales",
+        "Paseo gratuito de arquitectura, fotografía y río. Ir al final de la tarde y quedarse hasta la iluminación nocturna. Combinar Plaza de Mayo, puente y diques según energía. Comer en otra zona puede ayudar al presupuesto. Coordenada de referencia junto al puente. Fuente: https://turismo.buenosaires.gob.ar/es/otros-establecimientos/puente-de-la-mujer",
+        "Juana Manuela Gorriti 900",
+        -34.607472,
+        -58.366126,
+        "Por asignar",
+        "new-73c88e87-26f8-43f7-8d46-28eebc694c92"
+      ],
+      "updated": 1796184303082
+    },
+    "new-46904d67-fff8-4e85-a624-3ab1e337d5e3": {
+      "value": [
+        "Recoleta",
+        "Biblioteca Nacional Mariano Moreno",
+        "Arquitectura",
+        "Arte, diseño y paseos personales",
+        "Arquitectura brutalista y espacios culturales. Combinar con Recoleta y Floralis Genérica; consultar exposiciones, visitas y acceso interior. Fuente: https://www.bn.gov.ar/",
+        "Aguero 2502",
+        -34.584762,
+        -58.397754,
+        "Por asignar",
+        "new-46904d67-fff8-4e85-a624-3ab1e337d5e3"
+      ],
+      "updated": 1796184303082
+    },
+    "new-d15a9eb4-35b8-4594-8fce-8958afc90b42": {
+      "value": [
+        "Palermo",
+        "Jardín Botánico Carlos Thays",
+        "Jardín",
+        "Arte, diseño y paseos personales",
+        "Pausa entre plantas, esculturas y senderos cerca del alojamiento. Paseo suave, sin necesidad de completar muchos puntos. Consultar apertura; puede variar por clima. Fuente: https://buenosaires.gob.ar/jardinbotanico",
+        "Av. Santa Fe 3951",
+        -34.583734,
+        -58.417884,
+        "Por asignar",
+        "new-d15a9eb4-35b8-4594-8fce-8958afc90b42"
+      ],
+      "updated": 1796184303082
+    },
+    "new-0eea83d7-a0e5-4cf3-b4f6-05def6b3bff7": {
+      "value": [
+        "Belgrano",
+        "Barrancas de Belgrano",
+        "Parque",
+        "Arte, diseño y paseos personales",
+        "Combinar con Barrio Chino para un paseo de unas dos horas en total, a tu ritmo. Espacio público para descansar. Fuente: https://turismo.buenosaires.gob.ar/",
+        "Juramento 1800",
+        -34.558778,
+        -58.451137,
+        "Por asignar",
+        "new-0eea83d7-a0e5-4cf3-b4f6-05def6b3bff7"
+      ],
+      "updated": 1796184303082
+    },
+    "new-37de7c2b-f518-49c7-bd0e-89b22b7efb3f": {
+      "value": [
+        "Belgrano",
+        "Museo Larreta · Jardín Andaluz",
+        "Museo / jardín",
+        "Arte, diseño y paseos personales",
+        "Casa de arte español y jardín andaluz con senderos y rincones tranquilos. Especialmente afín a tu interés en patios, arquitectura y detalles. Consultar entrada, horario y acceso al jardín. Fuente: https://buenosaires.gob.ar/cultura/museos/museo-larreta",
+        "Juramento 2291",
+        -34.561129,
+        -58.455265,
+        "Por asignar",
+        "new-37de7c2b-f518-49c7-bd0e-89b22b7efb3f"
+      ],
+      "updated": 1796184303082
+    },
+    "new-5afc4653-bfdb-4cc0-a1cf-22694f146c8e": {
+      "value": [
+        "San Telmo",
+        "Pasaje Defensa · Casa de los Ezeiza",
+        "Pasaje / patio",
+        "Arte, diseño y paseos personales",
+        "Casona histórica con galerías y tres patios: del Tiempo, del Árbol y de los Ezeiza. Ideal para observar arquitectura y fotografiar. Acceso sujeto a apertura del predio. Fuente: https://turismo.buenosaires.gob.ar/es/atractivo/pasaje-defensa",
+        "Defensa 1179",
+        -34.621582,
+        -58.371397,
+        "Por asignar",
+        "new-5afc4653-bfdb-4cc0-a1cf-22694f146c8e"
+      ],
+      "updated": 1796184303082
+    },
+    "new-9303a73a-eb9e-4500-b706-24a10a505032": {
+      "value": [
+        "San Telmo",
+        "Pasaje San Lorenzo · Casa Mínima",
+        "Pasaje / arquitectura",
+        "Arte, diseño y paseos personales",
+        "Calle breve y particular con la Casa Mínima, de unos 2,5 metros de fachada. Paseo exterior; el acceso interior requiere consultar visitas y reservas. Fuente: https://turismo.buenosaires.gob.ar/es/otros-establecimientos/casa-m%C3%ADnima",
+        "San Lorenzo 380",
+        -34.616679,
+        -58.371477,
+        "Por asignar",
+        "new-9303a73a-eb9e-4500-b706-24a10a505032"
+      ],
+      "updated": 1796184303082
+    },
+    "new-e72f8a6d-92fb-4854-9367-4527562abf6c": {
+      "value": [
+        "Microcentro",
+        "Pasaje Roverano",
+        "Pasaje / arquitectura",
+        "Arte, diseño y paseos personales",
+        "Galería histórica que conecta Avenida de Mayo con Hipólito Yrigoyen. Parada breve para observar arquitectura y detalles. Recorrer durante apertura comercial. Fuente: https://turismo.buenosaires.gob.ar/es/otros-establecimientos/pasaje-roverano",
+        "Av. de Mayo 560",
+        -34.608645,
+        -58.374341,
+        "Por asignar",
+        "new-e72f8a6d-92fb-4854-9367-4527562abf6c"
+      ],
+      "updated": 1796184303082
+    },
+    "new-4778f2ed-8c9f-42a1-9194-5148b9b7efc2": {
+      "value": [
+        "Retiro",
+        "Museo Fernández Blanco · Palacio Noel",
+        "Museo / jardín",
+        "Arte, diseño y paseos personales",
+        "Palacio de arquitectura neocolonial con jardín, arte hispanoamericano y artes aplicadas. Consultar horarios, entrada y programación. Esta es la sede Palacio Noel, distinta de la Casa Fernández Blanco. Fuente: https://buenosaires.gob.ar/gcaba_historico/museo-fernandez-blanco",
+        "Suipacha 1422",
+        -34.590901,
+        -58.379932,
+        "Por asignar",
+        "new-4778f2ed-8c9f-42a1-9194-5148b9b7efc2"
+      ],
+      "updated": 1796184303082
+    },
+    "new-e858c9f6-8ea8-417d-bf68-514007adaed7": {
+      "value": [
+        "Microcentro",
+        "Convento San Ramón Nonato · Patio",
+        "Patio / patrimonio",
+        "Arte, diseño y paseos personales",
+        "Patio con galerías en un convento histórico: un rincón tranquilo en el Microcentro. Consultar acceso y horario; no asumir que está siempre abierto. Fuente: https://turismo.buenosaires.gob.ar/es/otros-establecimientos/convento-grande-san-ram%C3%B3n-nonato",
+        "Reconquista 269",
+        -34.604606,
+        -58.372345,
+        "Por asignar",
+        "new-e858c9f6-8ea8-417d-bf68-514007adaed7"
+      ],
+      "updated": 1796184303082
+    },
+    "new-b106c423-2dd3-415f-8046-192039f302bb": {
+      "value": [
+        "Palermo",
+        "Pasaje Russel · Arte urbano",
+        "Pasaje / arte urbano",
+        "Arte, diseño y paseos personales",
+        "Paseo por murales, fachadas y pequeñas calles de Palermo junto a Plaza Serrano; combinar con los pasajes Santa Rosa y Soria. Calle pública, preferible recorrer de día. Coordenada de referencia junto al acceso por Jorge Luis Borges. Fuente: https://turismo.buenosaires.gob.ar/es/24-48-72/sinpausa",
+        "Jorge Luis Borges 1700",
+        -34.588066,
+        -58.429277,
+        "Por asignar",
+        "new-b106c423-2dd3-415f-8046-192039f302bb"
+      ],
+      "updated": 1796184303082
+    },
+    "base-13": {
+      "value": [
+        "San Telmo",
+        "Mercado de San Telmo",
+        "Mercado",
+        "Clau + Phil Rosenthal",
+        "Recorrer San Telmo sin prisa: calles, mercado y detalles de edificios. Priorizar explorar sobre completar una lista.",
+        "Bolívar 970",
+        -34.6205,
+        -58.3725,
+        "",
+        "base-13"
+      ],
+      "updated": 1796184303082
+    },
+    "base-23": {
+      "value": [
+        "Recoleta",
+        "Floralis Genérica",
+        "Escultura",
+        "Clau",
+        "Combinar con Biblioteca Nacional y arquitectura de Recoleta; paseo con pausas según energía.",
+        "",
+        -34.5833,
+        -58.393,
+        "",
+        "base-23"
+      ],
+      "updated": 1796184303082
+    },
+    "base-26": {
+      "value": [
+        "Palermo Chico",
+        "MALBA",
+        "Museo",
+        "Clau",
+        "Prioridad cultural paga del viaje. Dedicar una mañana o tarde con energía; consultar entrada y exposición vigente.",
+        "Figueroa Alcorta 3415",
+        -34.576,
+        -58.403,
+        "",
+        "base-26"
+      ],
+      "updated": 1796184303082
+    },
+    "base-29": {
+      "value": [
+        "Palermo",
+        "Rosedal / Bosques de Palermo",
+        "Parque",
+        "Clau",
+        "Día suave entre parques y senderos; disfrutar sin traslados largos.",
+        "",
+        -34.572,
+        -58.416,
+        "",
+        "base-29"
+      ],
+      "updated": 1796184303082
+    },
+    "base-51": {
+      "value": [
+        "Belgrano",
+        "Barrio Chino",
+        "Barrio / gastronomía",
+        "Clau",
+        "Paseo por gráfica, empaques, supermercados asiáticos y comida para descubrir. Combinar con Barrancas y museos de Belgrano. Entrada al barrio libre; compras y comida opcionales. Preferir entre semana de día.",
+        "Arribeños 2100",
+        -34.557,
+        -58.45,
+        "",
+        "base-51"
+      ],
+      "updated": 1796184303082
+    },
+    "base-47": {
+      "value": [
+        "Tigre",
+        "Navegación por el Delta",
+        "Experiencia",
+        "Clau",
+        "Opcional: hacer solo si cabe en el presupuesto y la energía. No sacrificar comidas ni descanso para incluir Tigre/Delta. Navegación con costo extra; consultar tarifa.",
+        "Estación Fluvial",
+        -34.423,
+        -58.579,
+        "",
+        "base-47"
+      ],
+      "updated": 1796184303082
     }
   },
   "days": {
