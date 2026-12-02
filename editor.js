@@ -122,4 +122,16 @@ $('checklistGroups').addEventListener('click',event=>{
 $('checklistForm').onsubmit=event=>{event.preventDefault();const text=$('checklistText').value.trim(),group=$('checklistCategory').value.trim();if(!text||!group)return;const old=checklistItems().find(item=>item.id===editingChecklistId);if(saveChecklist(editingChecklistId,{value:{text,group,checked:old?.checked||false}}))$('checklistDialog').close();};
 
 refreshPlaces();
-(async()=>{try{const response=await fetch(api+'?ref=main&_='+Date.now(),{cache:'no-store',headers:{Accept:'application/vnd.github+json'}});if(!response.ok)throw Error();const file=await response.json();const merged=mergeEdits(edits,validEdits(decodeContent(file.content)));persist(merged);refreshPlaces();}catch{status('Modo local. Tus cambios se conservan aquí; sincroniza con GitHub para compartirlos entre dispositivos.');}})();
+(async()=>{try{
+ let remote;
+ try{
+  const response=await fetch(new URL('points.json?_='+Date.now(),location.href),{cache:'no-store'});
+  if(!response.ok)throw Error();
+  remote=validEdits(await response.json());
+ }catch{
+  const response=await fetch(api+'?ref=main&_='+Date.now(),{cache:'no-store',headers:{Accept:'application/vnd.github+json'}});
+  if(!response.ok)throw Error();
+  const file=await response.json();remote=validEdits(decodeContent(file.content));
+ }
+ const merged=mergeEdits(edits,remote);persist(merged);refreshPlaces();
+}catch{status('Modo local. Tus cambios se conservan aquí; sincroniza con GitHub para compartirlos entre dispositivos.');}})();
