@@ -246,6 +246,15 @@
     }
   },
   "days": {
+    "1": {
+      "value": [
+        "Dom. 29 nov.",
+        "San Telmo",
+        "Feria dominical, Plaza Dorrego, Pasaje Defensa, Mafalda y Mercado de San Telmo. Parada complementaria: Avenida de Mayo al 800, en Monserrat, vinculada al paseo por San Telmo.",
+        "Antigüedades, librerías, cafés históricos y Museo de Arte Moderno como adicional."
+      ],
+      "updated": 1795967691318
+    },
     "5": {
       "value": [
         "Jue. 3 dic.",
@@ -272,15 +281,6 @@
         "Falena, Gould, Mandrágora, Mercado de Pulgas, La Mezzetta y Café San Bernardo. Museo de Ciencias Naturales queda en Caballito, aparte."
       ],
       "updated": 1795799356560
-    },
-    "1": {
-      "value": [
-        "Dom. 29 nov.",
-        "San Telmo",
-        "Feria dominical, Plaza Dorrego, Pasaje Defensa, Mafalda y Mercado de San Telmo. Parada complementaria: Avenida de Mayo al 800, en Monserrat, vinculada al paseo por San Telmo.",
-        "Antigüedades, librerías, cafés históricos y Museo de Arte Moderno como adicional."
-      ],
-      "updated": 1795967691318
     }
   },
   "checklist": {
@@ -403,6 +403,346 @@
         "checked": false
       },
       "updated": 1795753475816
+    }
+  },
+  "expenses": {
+    "expense-1b90ea7d-8672-430a-a3e7-cac0fd248725": {
+      "value": {
+        "date": "2026-11-29",
+        "category": "Comidas y bebidas",
+        "note": "Desayuno",
+        "ars": 1500000,
+        "cop": 3315110,
+        "usd": 927,
+        "arsRate": 2.2100736030828516,
+        "usdRate": 3574.92907
+      },
+      "updated": 1796095500247
+    },
+    "expense-7ee2c26c-58d6-4429-b1ca-d17897174546": {
+      "value": {
+        "date": "2026-11-28",
+        "category": "Comidas y bebidas",
+        "note": "Desayuno aeropuerto",
+        "ars": 2010000,
+        "cop": 4442248,
+        "usd": 1243,
+        "arsRate": 2.2100736030828516,
+        "usdRate": 3574.92907
+      },
+      "updated": 1796095420760
+    },
+    "expense-c87887a9-0da6-4c89-963d-b6651546f636": {
+      "value": {
+        "date": "2026-11-28",
+        "category": "Comidas y bebidas",
+        "note": "Almuerzo",
+        "ars": 3800000,
+        "cop": 8398280,
+        "usd": 2349,
+        "arsRate": 2.2100736030828516,
+        "usdRate": 3574.92907
+      },
+      "updated": 1796095391676
+    },
+    "expense-fded5425-cf5b-4149-9831-13c9378382d0": {
+      "value": {
+        "date": "2026-11-28",
+        "category": "Comidas y bebidas",
+        "note": "Cena",
+        "ars": 2500000,
+        "cop": 5525184,
+        "usd": 1546,
+        "arsRate": 2.2100736030828516,
+        "usdRate": 3574.92907
+      },
+      "updated": 1796095469071
+    },
+    "expense-ebe983ef-83bd-4f62-9c81-2dc0b41d52f5": {
+      "value": {
+        "date": "2026-11-28",
+        "category": "Comidas y bebidas",
+        "note": "Cóctel sin licor",
+        "ars": 700000,
+        "cop": 1547052,
+        "usd": 433,
+        "arsRate": 2.2100736030828516,
+        "usdRate": 3574.92907
+      },
+      "updated": 1796095439037
+    },
+    "expense-ec983fff-d387-4928-8a14-33aaac027dca": {
+      "value": {
+        "date": "2026-11-28",
+        "category": "Farmacia y super",
+        "note": "Shampos, medicamento, hidratacion",
+        "ars": 6000000,
+        "cop": 13260442,
+        "usd": 3709,
+        "arsRate": 2.2100736030828516,
+        "usdRate": 3574.92907
+      },
+      "updated": 1795968995091
+    },
+    "expense-a377565f-4387-4c50-a17d-d4e000329214": {
+      "value": {
+        "date": "2026-11-29",
+        "category": "Transporte",
+        "note": "Didi Mercado San Telmo",
+        "ars": 930000,
+        "cop": 2055368,
+        "usd": 575,
+        "arsRate": 2.2100736030828516,
+        "usdRate": 3574.92907
+      },
+      "updated": 1795969734325
+    },
+    "expense-773bb58a-6855-48e5-814d-5e305579acb2": {
+      "value": {
+        "date": "2026-11-29",
+        "category": "Comida y bebidas",
+        "note": "Helado",
+        "ars": 600000,
+        "cop": 1326044,
+        "usd": 371,
+        "arsRate": 2.2100736030828516,
+        "usdRate": 3574.92907
+      },
+      "updated": 1795974589883
+    },
+    "expense-f9e1686a-120d-4d36-b5f0-16dcd98a59f3": {
+      "value": {
+        "date": "2026-11-29",
+        "category": "Compras",
+        "note": "Gorra",
+        "ars": 1900000,
+        "cop": 4199140,
+        "usd": 1175,
+        "arsRate": 2.2100736030828516,
+        "usdRate": 3574.92907
+      },
+      "updated": 1795974604197
+    },
+    "expense-2baf8433-7a5c-4e83-8759-a761b9aba698": {
+      "value": {
+        "date": "2026-11-29",
+        "category": "Almuerzo",
+        "note": "Bondiola",
+        "ars": 2900000,
+        "cop": 6409213,
+        "usd": 1793,
+        "arsRate": 2.2100736030828516,
+        "usdRate": 3574.92907
+      },
+      "updated": 1795983297190
+    },
+    "expense-f45de260-4121-4a1e-a741-7b6a823a999a": {
+      "value": {
+        "date": "2026-11-29",
+        "category": "Comida y bebidas",
+        "note": "Agua saborizada",
+        "ars": 450000,
+        "cop": 994533,
+        "usd": 278,
+        "arsRate": 2.2100736030828516,
+        "usdRate": 3574.92907
+      },
+      "updated": 1796002520400
+    },
+    "expense-f2fac367-eb71-4af6-a371-b0f04fd56036": {
+      "value": {
+        "date": "2026-11-29",
+        "category": "Transporte",
+        "note": "Didi regreso",
+        "ars": 1200000,
+        "cop": 2652088,
+        "usd": 742,
+        "arsRate": 2.2100736030828516,
+        "usdRate": 3574.92907
+      },
+      "updated": 1796002538192
+    },
+    "expense-133db4f2-4f60-4179-a7fe-5c5e4386ac04": {
+      "value": {
+        "date": "2026-11-29",
+        "category": "Comida y bebidas",
+        "note": "Cena",
+        "ars": 2550000,
+        "cop": 5635688,
+        "usd": 1576,
+        "arsRate": 2.2100736030828516,
+        "usdRate": 3574.92907
+      },
+      "updated": 1796002642465
+    },
+    "expense-fcdf60a9-856f-42a6-877b-8fd61f743b4c": {
+      "value": {
+        "date": "2026-11-29",
+        "category": "Comida y bebidas",
+        "note": "Pomelada",
+        "ars": 700000,
+        "cop": 1547052,
+        "usd": 433,
+        "arsRate": 2.2100736030828516,
+        "usdRate": 3574.92907
+      },
+      "updated": 1796059125578
+    },
+    "expense-b6dbd2ca-f8f2-413c-bddb-f8b09aa5dedf": {
+      "value": {
+        "date": "2026-11-30",
+        "category": "Comida y bebidas",
+        "note": "Brunch",
+        "ars": 2970000,
+        "cop": 6563919,
+        "usd": 1836,
+        "arsRate": 2.2100736030828516,
+        "usdRate": 3574.92907
+      },
+      "updated": 1796059146605
+    },
+    "expense-8ddb854c-c910-4e9b-9269-7402eb01b635": {
+      "value": {
+        "date": "2026-11-30",
+        "category": "Comida y bebidas",
+        "note": "Cena",
+        "ars": 1900000,
+        "cop": 4199140,
+        "usd": 1175,
+        "arsRate": 2.2100736030828516,
+        "usdRate": 3574.92907
+      },
+      "updated": 1796095059461
+    },
+    "expense-ad5e91e4-4d87-44b2-9ca6-55f82a24d199": {
+      "value": {
+        "date": "2026-11-30",
+        "category": "Comida y bebidas",
+        "note": "Helado",
+        "ars": 950000,
+        "cop": 2099570,
+        "usd": 587,
+        "arsRate": 2.2100736030828516,
+        "usdRate": 3574.92907
+      },
+      "updated": 1796095083999
+    },
+    "expense-cedf73b2-99fe-4872-9953-5b052125dbd8": {
+      "value": {
+        "date": "2026-11-30",
+        "category": "Supermercado",
+        "note": "Aguas y crema dental",
+        "ars": 1260000,
+        "cop": 2784693,
+        "usd": 779,
+        "arsRate": 2.2100736030828516,
+        "usdRate": 3574.92907
+      },
+      "updated": 1796095264243
+    },
+    "expense-c112640c-f0d9-46df-ad99-b22e9586bff2": {
+      "value": {
+        "date": "2026-11-30",
+        "category": "Comida y bebidas",
+        "note": "Bus",
+        "ars": 90000,
+        "cop": 198907,
+        "usd": 56,
+        "arsRate": 2.2100736030828516,
+        "usdRate": 3574.92907
+      },
+      "updated": 1796095348712
+    },
+    "expense-6b3e5115-27b9-4474-9022-6e7842f7b464": {
+      "value": {
+        "date": "2026-12-01",
+        "category": "Transporte",
+        "note": "Bus Recoleta",
+        "ars": 90000,
+        "cop": 198907,
+        "usd": 56,
+        "arsRate": 2.2100736030828516,
+        "usdRate": 3574.92907
+      },
+      "updated": 1796142774680
+    },
+    "expense-ec4d86ef-a1aa-4c83-9811-04b4ba8966e8": {
+      "value": {
+        "date": "2026-12-01",
+        "category": "Comida y bebidas",
+        "note": "Almuerzo",
+        "ars": 4800000,
+        "cop": 10608353,
+        "usd": 2967,
+        "arsRate": 2.2100736030828516,
+        "usdRate": 3574.92907
+      },
+      "updated": 1796143158865
+    },
+    "expense-566debd9-bbb3-4d21-8e73-a60a0df46349": {
+      "value": {
+        "date": "2026-12-01",
+        "category": "Lugares de interés",
+        "note": "Cementerio",
+        "ars": 2850000,
+        "cop": 6298710,
+        "usd": 1762,
+        "arsRate": 2.2100736030828516,
+        "usdRate": 3574.92907
+      },
+      "updated": 1796148264552
+    },
+    "expense-321150c8-23f6-4418-ab18-cbba943fe81e": {
+      "value": {
+        "date": "2026-12-01",
+        "category": "Comida y bebidas",
+        "note": "Café Ateneo",
+        "ars": 1900000,
+        "cop": 4199140,
+        "usd": 1175,
+        "arsRate": 2.2100736030828516,
+        "usdRate": 3574.92907
+      },
+      "updated": 1796158117634
+    },
+    "expense-13613474-c0df-42df-a658-9757e10a46de": {
+      "value": {
+        "date": "2026-12-01",
+        "category": "Transporte",
+        "note": "Bus Ateneo",
+        "ars": 90000,
+        "cop": 198907,
+        "usd": 56,
+        "arsRate": 2.2100736030828516,
+        "usdRate": 3574.92907
+      },
+      "updated": 1796158157904
+    },
+    "expense-e7eb1821-a80e-4cc6-9989-c07e8d093e10": {
+      "value": {
+        "date": "2026-12-01",
+        "category": "Compras",
+        "note": "Camisetas y cepillo",
+        "ars": 6700000,
+        "cop": 14807493,
+        "usd": 4142,
+        "arsRate": 2.2100736030828516,
+        "usdRate": 3574.92907
+      },
+      "updated": 1796165551013
+    },
+    "expense-1952b8a4-11ca-4964-a957-3a5d51cc8cc6": {
+      "value": {
+        "date": "2026-12-01",
+        "category": "Transporte",
+        "note": "Bus casa",
+        "ars": 90000,
+        "cop": 198907,
+        "usd": 56,
+        "arsRate": 2.2100736030828516,
+        "usdRate": 3574.92907
+      },
+      "updated": 1796165584036
     }
   }
 }
