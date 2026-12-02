@@ -277,17 +277,17 @@
     "new-243c16ad-3235-4c4e-a221-8874a9cf6e86": {
       "value": [
         "Recoleta",
-        "Morris Arte Gráfico",
+        "BAUMM · Mochilas y accesorios",
         "Diseño independiente",
         "Tiendas de diseño de autor",
-        "Galería Patio del Liceo, local 21. Prints, serigrafía, risografía, postales y objetos de artistas locales. Priorizar ediciones gráficas y piezas pequeñas; confirmar horario. Fuente: https://www.morrisartegrafico.com.ar/contacto/ Ubicación por dirección: USIG CABA.",
+        "Recoleta, cerca de Palermo. Galería Patio del Liceo, local 24. Mochilas, riñoneras, bolsos y morrales de diseño sustentable, con líneas de materiales reutilizados; también indumentaria. Martes a sábados 15 a 20 según web; confirmar. Fuente: https://www.baumm.ar/ Coordenadas por dirección: USIG CABA.",
         "Av. Santa Fe 2729",
         -34.593044,
         -58.405367,
         "Por asignar",
         "new-243c16ad-3235-4c4e-a221-8874a9cf6e86"
       ],
-      "updated": 1796183143806
+      "updated": 1796183831368
     },
     "new-e949655e-107a-46c3-ac31-078239260e03": {
       "value": [
@@ -453,6 +453,51 @@
         "new-12a66025-9738-4625-81c5-d82a7291491a"
       ],
       "updated": 1796183567158
+    },
+    "new-668ffe24-44ab-4f05-8be8-4bface7183c6": {
+      "value": [
+        "Palermo",
+        "NIMES · Taller y tienda",
+        "Diseño independiente",
+        "Tiendas de diseño de autor",
+        "Palermo Viejo. Marca local de bolsos, accesorios de cuero, ropa de denim y algodón. Diseño funcional y materiales naturales; estética distinta a los textiles de Gorrión. Taller y tienda. Lunes a viernes 12 a 18, sábados 14 a 19 según web; confirmar. Fuente: https://nimesba.com.ar/pages/nosotros Coordenadas por dirección: USIG CABA.",
+        "Gorriti 4847",
+        -34.590328,
+        -58.429652,
+        "Por asignar",
+        "new-668ffe24-44ab-4f05-8be8-4bface7183c6"
+      ],
+      "updated": 1796183831368
+    },
+    "new-1dfa7795-fb82-4f65-a857-efabc761ca3a": {
+      "value": [
+        "Palermo",
+        "Fondado · Ropa de diseño",
+        "Diseño independiente",
+        "Tiendas de diseño de autor",
+        "Palermo, zona Botánico. Ropa de diseño de pequeñas producciones, variedad de colores y modelos; camisas, vestidos y denim. Local de atención al público. Lunes a viernes 10:30 a 19, sábados 10:30 a 14:30 según web; confirmar. Fuente: https://www.fondado.com/contacto/ Coordenadas por dirección: USIG CABA.",
+        "Ugarteche 3035",
+        -34.580913,
+        -58.412089,
+        "Por asignar",
+        "new-1dfa7795-fb82-4f65-a857-efabc761ca3a"
+      ],
+      "updated": 1796183831368
+    },
+    "new-c6c6857d-01fd-4998-a633-5ee8bc2948b8": {
+      "value": [
+        "Palermo",
+        "PM Studio 4 · Diseño emergente",
+        "Diseño independiente",
+        "Tiendas de diseño de autor",
+        "Palermo, zona Distrito Arcos/Pacífico. Espacio multimarca con más de 40 marcas de diseño emergente. Principalmente ropa de autor; consultar accesorios disponibles. Precios de diseñador. Confirmar días y horario antes de ir. Fuente: https://www.pmstudio4.com.ar/studio/ Coordenadas por dirección: USIG CABA.",
+        "Godoy Cruz 2511",
+        -34.580645,
+        -58.426923,
+        "Por asignar",
+        "new-c6c6857d-01fd-4998-a633-5ee8bc2948b8"
+      ],
+      "updated": 1796183831368
     }
   },
   "days": {
