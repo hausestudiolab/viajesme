@@ -108,7 +108,7 @@ button,input,select{font:inherit}button{cursor:pointer}.shell{max-width:1020px;m
 </section>
 <section id="mapaView" class="hidden">
 <div class="section-head"><div><div class="eyebrow">Ubicación y navegación</div><h2>Mapa</h2></div></div>
-<div class="map-wrap"><div class="map-controls"><div class="check-dropdown" id="mapSectorDD" data-target="mapSector"><button type="button" class="check-trigger" aria-expanded="false">Todos los sectores <span>⌄</span></button><div class="check-menu"></div></div><input type="hidden" id="mapSector"><select id="mapCat"></select><select id="mapDate"></select></div><div id="map" role="application" aria-label="Mapa interactivo de lugares de Buenos Aires"></div><div class="map-note">Mapa interactivo de OpenStreetMap. Selecciona un marcador para ver el lugar y abrir indicaciones en Google Maps. Requiere conexión a internet.</div></div>
+<div class="map-wrap"><div class="map-controls"><div class="check-dropdown" id="mapSectorDD" data-target="mapSector"><button type="button" class="check-trigger" aria-expanded="false">Todos los sectores <span>⌄</span></button><div class="check-menu"></div></div><input type="hidden" id="mapSector"><select id="mapCat"></select><select id="mapDate"></select></div><div class="location-controls" style="padding:0 14px 10px"><button type="button" id="locateMe" aria-pressed="false">Mi ubicación</button><p id="locationStatus" role="status" aria-live="polite" style="font-size:.85rem;margin:6px 0 0">Activa tu ubicación para verla en el mapa mientras esta página esté abierta.</p></div><div id="map" role="application" aria-label="Mapa interactivo de lugares de Buenos Aires"></div><div class="map-note">Mapa interactivo de OpenStreetMap. Selecciona un marcador para ver el lugar y abrir indicaciones en Google Maps. Requiere conexión a internet.</div></div>
 <div class="routebox"><h3>Crear recorrido en Google Maps</h3><p>Selecciona un sector y abre sus lugares geolocalizados en una ruta. Google Maps permite ajustar el orden y el medio de transporte.</p><a class="route-link" id="routeLink" target="_blank" rel="noopener">Abrir recorrido del sector ↗</a></div>
 </section>
 <div class="footer">Guía personal de viaje · Datos de recomendaciones recopiladas y lugares por verificar. Confirma horarios, precios, direcciones y funcionamiento antes de desplazarte. Los enlaces de navegación requieren internet.</div>
@@ -329,4 +329,5 @@ renderAgenda();renderSector();renderAll();
 <script src="expenses.js?v=mobile-fit-2"></script>
 <script src="editor.js"></script>
 <script src="currency.js"></script>
+<script src="location.js?v=1"></script>
 </body></html>
