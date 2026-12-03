@@ -3,7 +3,7 @@
  const button=document.getElementById('locateMe'),status=document.getElementById('locationStatus');
  let watch=null,point=null,accuracy=null,last=null,following=false,centerNext=false;
  const label=()=>{button.textContent=watch===null?'Mi ubicación':'Detener ubicación';button.setAttribute('aria-pressed',String(watch!==null));};
- function stop(message){if(watch!==null)navigator.geolocation.clearWatch(watch);watch=null;following=false;centerNext=false;if(point&&map)map.removeLayer(point);if(accuracy&&map)map.removeLayer(accuracy);point=null;accuracy=null;last=null;label();status.textContent=message;}
+ function stop(message){if(watch!==null)navigator.geolocation.clearWatch(watch);watch=null;following=false;centerNext=false;if(point&&map)map.removeLayer(point);if(accuracy&&map)map.removeLayer(accuracy);point=null;accuracy=null;last=null;label();status.textContent=message;window.dispatchEvent(new CustomEvent('guide-location-stopped'));}
  function draw(){
   if(!last||!map)return;
   const position=[last.latitude,last.longitude];
@@ -20,7 +20,7 @@
   following=true;centerNext=true;status.textContent='Buscando tu ubicación… Autoriza el acceso si el celular lo solicita.';
   try{watch=navigator.geolocation.watchPosition(position=>{
    const c=position.coords;if(!Number.isFinite(c.latitude)||!Number.isFinite(c.longitude)||!Number.isFinite(c.accuracy))return;
-   last=c;draw();status.textContent='Ubicación en vivo · precisión aproximada '+Math.round(c.accuracy)+' m. Arrastra el mapa para explorar.';
+   last={latitude:c.latitude,longitude:c.longitude,accuracy:c.accuracy,timestamp:position.timestamp||Date.now()};draw();window.dispatchEvent(new CustomEvent('guide-location-update'));status.textContent='Ubicación en vivo · precisión aproximada '+Math.round(c.accuracy)+' m. Arrastra el mapa para explorar.';
   },error=>{
    if(error.code===1){stop('Acceso denegado. Permite la ubicación para este sitio en los ajustes del navegador y vuelve a pulsar Mi ubicación.');return;}
    status.textContent=error.code===3?'La ubicación está tardando. Seguimos intentando; busca un lugar con mejor señal.':'No se obtiene señal de ubicación. Seguimos intentando.';
@@ -33,5 +33,6 @@
  const previousInit=initMap;let boundMap=null;
  initMap=function(){previousInit();if(map&&boundMap!==map){boundMap=map;map.on('dragstart',()=>{following=false;if(last)status.textContent='Ubicación en vivo. Toca el punto azul para identificarte; se sigue actualizando.';});}draw();};
  window.addEventListener('pagehide',()=>stop('Ubicación detenida. Pulsa Mi ubicación para volver a activarla.'));
+ window.guideLocation={getPosition:()=>last?{...last}:null,start:()=>{if(watch===null)button.click();},pauseFollowing:()=>{following=false;centerNext=false;}};
  label();
 })();
