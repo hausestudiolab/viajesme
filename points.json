@@ -550,14 +550,14 @@
         "Palacio Barolo",
         "Arquitectura",
         "Arte, diseño y paseos personales",
-        "Arquitectura simbólica inspirada en la Divina Comedia. El recorrido interior es pago; consultar reserva y tarifa. Opción especial si encaja en el presupuesto. Fuente: https://palaciobarolo.com.ar/",
+        "Hacia las 18:00, después de Avenida de Mayo. Exterior; recorrido interior pago solo con turno confirmado. No hay entrada reservada.",
         "Av. de Mayo 1370",
         -34.609433,
         -58.385828,
-        "Por asignar",
+        "Jue. 3 dic.",
         "new-95b9b20e-dfc1-4ad0-9ab6-acb4780ef9ea"
       ],
-      "updated": 1796184303082
+      "updated": 1796304713103
     },
     "new-8aae9971-8e91-4a2f-a530-e1b0d0a9c9dc": {
       "value": [
@@ -599,10 +599,10 @@
         "Juana Manuela Gorriti 900",
         -34.607472,
         -58.366126,
-        "Por asignar",
+        "Jue. 3 dic.",
         "new-73c88e87-26f8-43f7-8d46-28eebc694c92"
       ],
-      "updated": 1796184303082
+      "updated": 1796304713103
     },
     "new-46904d67-fff8-4e85-a624-3ab1e337d5e3": {
       "value": [
@@ -704,10 +704,10 @@
         "Av. de Mayo 560",
         -34.608645,
         -58.374341,
-        "Por asignar",
+        "Jue. 3 dic.",
         "new-e72f8a6d-92fb-4854-9367-4527562abf6c"
       ],
-      "updated": 1796184303082
+      "updated": 1796304713103
     },
     "new-4778f2ed-8c9f-42a1-9194-5148b9b7efc2": {
       "value": [
@@ -1263,6 +1263,201 @@
         "new-91fca24d-ffc5-496a-a492-d1d05a96dd14"
       ],
       "updated": 1796241718675
+    },
+    "new-ddf1a6c2-1f13-4526-af76-0bfc1eb5d193": {
+      "value": [
+        "Microcentro",
+        "Teatro Colón",
+        "Arquitectura",
+        "Recorrido jueves 3 de diciembre",
+        "11:00. Exterior y Plaza Lavalle. Visita interior solo con turno y entrada; no hay reserva realizada.",
+        "Cerrito 628",
+        -34.601054,
+        -58.382442,
+        "Jue. 3 dic.",
+        "new-ddf1a6c2-1f13-4526-af76-0bfc1eb5d193"
+      ],
+      "updated": 1796304713102
+    },
+    "new-11934e57-4322-4529-9f10-d7a93e630cf2": {
+      "value": [
+        "Microcentro",
+        "Plaza Lavalle",
+        "Plaza",
+        "Recorrido jueves 3 de diciembre",
+        "11:00–11:45. Paseo junto al Teatro Colón.",
+        "Libertad 600",
+        -34.601546,
+        -58.383953,
+        "Jue. 3 dic.",
+        "new-11934e57-4322-4529-9f10-d7a93e630cf2"
+      ],
+      "updated": 1796304713102
+    },
+    "new-033d1d0a-2b9c-4c6e-bc61-aaa228b883d2": {
+      "value": [
+        "Microcentro",
+        "Obelisco",
+        "Punto de interés",
+        "Recorrido jueves 3 de diciembre",
+        "11:45–12:15. Vista exterior y fotografías; sin ascenso reservado.",
+        "Av. Corrientes 1066",
+        -34.60361,
+        -58.381802,
+        "Jue. 3 dic.",
+        "new-033d1d0a-2b9c-4c6e-bc61-aaa228b883d2"
+      ],
+      "updated": 1796304713102
+    },
+    "new-2e914ccb-60e5-4492-90bb-11f8118dc52e": {
+      "value": [
+        "Microcentro",
+        "Diagonal Norte · Arquitectura",
+        "Paseo",
+        "Recorrido jueves 3 de diciembre",
+        "Caminar desde el Obelisco hacia Plaza de Mayo, observando cúpulas y fachadas. Coordenada de referencia del recorrido.",
+        "Diagonal Norte 800",
+        -34.605992,
+        -58.377527,
+        "Jue. 3 dic.",
+        "new-2e914ccb-60e5-4492-90bb-11f8118dc52e"
+      ],
+      "updated": 1796304713102
+    },
+    "new-0bf53eb9-bff5-4a91-869d-da55b4ac84a7": {
+      "value": [
+        "Microcentro",
+        "Catedral Metropolitana",
+        "Patrimonio",
+        "Recorrido jueves 3 de diciembre",
+        "12:15–13:15 junto a Plaza de Mayo. Consultar acceso durante celebraciones. Horario turístico referido: lunes a viernes 8 a 19.",
+        "Rivadavia 437",
+        -34.607894,
+        -58.373197,
+        "Jue. 3 dic.",
+        "new-0bf53eb9-bff5-4a91-869d-da55b4ac84a7"
+      ],
+      "updated": 1796304713102
+    },
+    "new-d5db4dd9-11f4-4fb3-b7da-92792474e3b0": {
+      "value": [
+        "Microcentro",
+        "Casa Rosada · Exterior",
+        "Patrimonio",
+        "Recorrido jueves 3 de diciembre",
+        "12:15–13:15. Fachada desde Plaza de Mayo; no implica visita interior.",
+        "Balcarce 50",
+        -34.608107,
+        -58.370769,
+        "Jue. 3 dic.",
+        "new-d5db4dd9-11f4-4fb3-b7da-92792474e3b0"
+      ],
+      "updated": 1796304713102
+    },
+    "new-3f6ef82d-bf86-405e-968f-5dc4f56ec4bb": {
+      "value": [
+        "Microcentro",
+        "Cabildo · Interior opcional",
+        "Museo",
+        "Recorrido jueves 3 de diciembre",
+        "14:15–15:00 opcional. Jueves 10:30–18:00 según web oficial. Priorizar arquitectura exterior si prefieres guardar energía para la noche.",
+        "Bolivar 65",
+        -34.608851,
+        -58.373567,
+        "Jue. 3 dic.",
+        "new-3f6ef82d-bf86-405e-968f-5dc4f56ec4bb"
+      ],
+      "updated": 1796304713102
+    },
+    "new-0826c6dc-4b2f-42ed-9229-1841cf0d748c": {
+      "value": [
+        "Monserrat",
+        "Avenida de Mayo · Paseo",
+        "Paseo",
+        "Recorrido jueves 3 de diciembre",
+        "16:30–18:15. Recorrido de arquitectura entre Pasaje Roverano, Tortoni y Palacio Barolo; pausas según energía. Coordenada de referencia de la avenida.",
+        "Av. de Mayo 1000",
+        -34.609073,
+        -58.38057,
+        "Jue. 3 dic.",
+        "new-0826c6dc-4b2f-42ed-9229-1841cf0d748c"
+      ],
+      "updated": 1796304713102
+    },
+    "new-1b7427cd-ecba-43fe-a6e1-c98eed322e1e": {
+      "value": [
+        "Puerto Madero",
+        "Puerto Madero · Paseo por los diques",
+        "Paseo",
+        "Recorrido jueves 3 de diciembre",
+        "19:00–20:15. Paseo exterior junto al agua y Puente de la Mujer; atardecer aproximadamente 19:53. Sin entrada.",
+        "Alicia Moreau de Justo 900",
+        -34.608465,
+        -58.366501,
+        "Jue. 3 dic.",
+        "new-1b7427cd-ecba-43fe-a6e1-c98eed322e1e"
+      ],
+      "updated": 1796304713102
+    },
+    "new-b9da6965-5c0c-42ec-b63d-4a52fc880cbf": {
+      "value": [
+        "Microcentro",
+        "Corrientes de noche · Librerías y cena",
+        "Paseo nocturno",
+        "Recorrido jueves 3 de diciembre",
+        "Desde las 21:00. Librerías, marquesinas y cena, sin necesidad de alcohol ni entrada a una función. Coordenada de referencia del paseo.",
+        "Av. Corrientes 1400",
+        -34.604066,
+        -58.386397,
+        "Jue. 3 dic.",
+        "new-b9da6965-5c0c-42ec-b63d-4a52fc880cbf"
+      ],
+      "updated": 1796304713102
+    },
+    "base-30": {
+      "value": [
+        "Microcentro",
+        "Plaza de Mayo",
+        "Patrimonio",
+        "Clau",
+        "12:15–13:15. Plaza, Catedral y Casa Rosada por fuera. Cabildo interior opcional más tarde.",
+        "",
+        -34.608,
+        -58.371,
+        "Jue. 3 dic.",
+        "base-30"
+      ],
+      "updated": 1796304713102
+    },
+    "base-31": {
+      "value": [
+        "Monserrat",
+        "Manzana de las Luces",
+        "Patrimonio",
+        "Clau",
+        "15:15–16:30. Visita guiada publicada miércoles a viernes 15:15, gratis sin reserva y según cupo. Llegar antes. Jueves abierto 11 a 18. Confirmar espacios disponibles.",
+        "Perú 272",
+        -34.611,
+        -58.374,
+        "Jue. 3 dic.",
+        "base-31"
+      ],
+      "updated": 1796304713102
+    },
+    "base-32": {
+      "value": [
+        "Microcentro",
+        "Café Tortoni",
+        "Café",
+        "Clau",
+        "Café histórico",
+        "Avenida de Mayo 825",
+        -34.608,
+        -58.38,
+        "Jue. 3 dic.",
+        "base-32"
+      ],
+      "updated": 1796304713102
     }
   },
   "days": {
@@ -1278,11 +1473,11 @@
     "5": {
       "value": [
         "Jue. 3 dic.",
-        "Microcentro y Monserrat",
-        "Plaza de Mayo, Casa Rosada, Catedral, Cabildo, Manzana de las Luces, Tortoni, Obelisco y Corrientes. Por la noche: show de tango, después del centro, el Obelisco y la Avenida Corrientes; así aprovechas que ya estarás en la zona sin desplazarte desde Palermo exclusivamente para el espectáculo.",
-        "Librería de Ávila, CP67, La Ideal, Los Galgos, Che Malbec, teatro y ronda de Plaza de Mayo. Tango · Para el presupuesto total de COP 3 millones, priorizar solo espectáculo y comer antes en un restaurante de precio moderado. Opciones: Tango Porteño (Centro, cerca del Obelisco): ARS 60.000, solo espectáculo, tarifa promocional publicada según la referencia compartida; producción teatral grande en un antiguo cine art déco. Piazzolla Tango (Microcentro, Galería Güemes): desde ARS 53.302, solo espectáculo, sin traslados ni cena; destaca la arquitectura de la sala. Salón Marabú (Microcentro, Maipú 365): alternativa de milonga tradicional, con ambiente social y baile; programación y precio según la noche. Para el jueves 3, elegir entre Piazzolla Tango y Tango Porteño. Reservar aproximadamente COP 150.000–200.000 para la entrada y algo más para el regreso a Palermo: valores de planificación, no una conversión cambiaria verificada. El 3 de diciembre encaja con las programaciones habituales según la referencia compartida, pero la disponibilidad específica de esa noche sigue pendiente de confirmación. Consultar tarifas, entradas y disponibilidad antes de reservar."
+        "Centro, arquitectura y Puerto Madero · noche en Corrientes",
+        "Salir 10:00. 11:00 Colón y Plaza Lavalle; 11:45 Obelisco y Diagonal Norte; 12:15 Plaza de Mayo, Catedral y Casa Rosada exterior; 13:15 almuerzo; 14:15 Cabildo opcional; 15:15 Manzana de las Luces; 16:30 Roverano, Avenida de Mayo, Tortoni opcional y Barolo; 19:00 Puerto Madero y Puente de la Mujer; desde 21:00 Corrientes, librerías y cena.",
+        "Horarios orientativos con pausas. Colón y Barolo por fuera salvo entrada y turno confirmados. Cabildo opcional, jueves 10:30–18:00; Manzana de las Luces jueves 11–18 y guiada 15:15 según cupo. Atardecer cerca de 19:53. Tango sigue opcional, no reservado. MALBA permanece el lunes 7 desde las 12:00. No intentar completar todo si estás cansada."
       ],
-      "updated": 1795737456761
+      "updated": 1796304713103
     },
     "6": {
       "value": [
